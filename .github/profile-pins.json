@@ -18,10 +18,6 @@
         {
           "name": "PokeBonk-Desktop",
           "desc": "Descargas oficiales de la app de escritorio de PokéBonk"
-        },
-        {
-          "name": "DaFeiYu-Max",
-          "desc": "Better Deepseek shape pet software, adapted to Windows + macOS, refactored using TypeScript and Zig, with some built-in tools for online social networking"
         }
       ]
     },
