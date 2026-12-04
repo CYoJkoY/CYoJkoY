@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="915" height="420" viewBox="0 0 915 420" role="img" aria-labelledby="title desc">
 <title id="title">Recent commits and contribution statistics</title>
-<desc id="desc">The five latest commits by CYoJkoY in pinned public repositories, followed by 4,667 contributions from 2025-11-30 to 2026-12-02, across 228 active days.</desc>
+<desc id="desc">The five latest commits by CYoJkoY in pinned public repositories, followed by 4,712 contributions from 2025-11-30 to 2026-12-04, across 230 active days.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.frame{fill:#1B1C20;stroke:#3B3935}.eyebrow{fill:#A39F95;font-size:10px;letter-spacing:2px}.row-date{fill:#A39F95;font-size:11px}.row-repo{fill:#EDEAE2;font-size:12.5px;font-weight:600}a{text-decoration:none}.row-message{fill:#A39F95;font-size:11px}.stat{fill:#EDEAE2;font-family:Georgia,'Times New Roman',serif;font-size:26px}.stat-label{fill:#A39F95;font-size:9.5px;letter-spacing:1.2px}</style>
 <rect class="frame" x=".5" y=".5" width="914" height="247" rx="2"/>
 <path d="M24 12H88" stroke="#C84A3B" stroke-width="2"/>
 <text class="eyebrow" x="24" y="30">LATEST WORK</text>
 <path d="M32 54V208" stroke="#3B3935"/>
-<circle cx="32" cy="60" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="64" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/AzSkills/commit/611b242"><text x="146" y="64" class="row-repo">AzSkills</text></a><text x="380" y="64" class="row-message">Build the promised task-family list from the workflows that actually…</text>
-<circle cx="32" cy="96" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="100" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/AzSkills/commit/9cc2145"><text x="146" y="100" class="row-repo">AzSkills</text></a><text x="380" y="100" class="row-message">Do not hand over a workflow the request did not actually match (#178)</text>
-<circle cx="32" cy="132" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="136" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/AzSkills/commit/b4aef8c"><text x="146" y="136" class="row-repo">AzSkills</text></a><text x="380" y="136" class="row-message">Give the model a reason and a way to reach AzSkills on its own (#176)</text>
-<circle cx="32" cy="168" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="172" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/AzSkills/commit/3990119"><text x="146" y="172" class="row-repo">AzSkills</text></a><text x="380" y="172" class="row-message">Put the pin id on every panel row and let a search start with a (#174)</text>
-<circle cx="32" cy="204" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="208" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/YokoAndCave-Fantasy/commit/2d91ad7"><text x="146" y="208" class="row-repo">YokoAndCave-Fantasy</text></a><text x="380" y="208" class="row-message">1. 移除 shop 扩展的影子基类：删除 extensions/base_shop.gd 并从 mod_main.gd 的扩展列表移除，…</text>
+<circle cx="32" cy="60" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="64" class="row-date">2026-12-03</text><a href="https://github.com/CYoJkoY/AzSkills/commit/f6a994e"><text x="146" y="64" class="row-repo">AzSkills</text></a><text x="380" y="64" class="row-message">Make AzSkills Codex-only and ship real brand icons (#190)</text>
+<circle cx="32" cy="96" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="100" class="row-date">2026-12-03</text><a href="https://github.com/CYoJkoY/AzSkills/commit/c408810"><text x="146" y="100" class="row-repo">AzSkills</text></a><text x="380" y="100" class="row-message">State the measured architecture in the design doc (#184)</text>
+<circle cx="32" cy="132" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="136" class="row-date">2026-12-03</text><a href="https://github.com/CYoJkoY/AzSkills/commit/dcd9fab"><text x="146" y="136" class="row-repo">AzSkills</text></a><text x="380" y="136" class="row-message">Verify the guard and the tools in a real pi session (#182)</text>
+<circle cx="32" cy="168" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="172" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/AzSkills/commit/611b242"><text x="146" y="172" class="row-repo">AzSkills</text></a><text x="380" y="172" class="row-message">Build the promised task-family list from the workflows that actually…</text>
+<circle cx="32" cy="204" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="208" class="row-date">2026-12-02</text><a href="https://github.com/CYoJkoY/AzSkills/commit/9cc2145"><text x="146" y="208" class="row-repo">AzSkills</text></a><text x="380" y="208" class="row-message">Do not hand over a workflow the request did not actually match (#178)</text>
 <rect class="frame" x=".5" y="264.5" width="914" height="155" rx="2"/>
 <path d="M24 276H88" stroke="#C84A3B" stroke-width="2"/>
 <text class="eyebrow" x="24" y="296">THIS YEAR IN NUMBERS</text>
-<text x="24" y="352" class="stat">228</text><text x="24" y="378" class="stat-label">ACTIVE DAYS</text>
-<text x="246" y="352" class="stat">51 days</text><text x="246" y="378" class="stat-label">LONGEST STREAK</text>
+<text x="24" y="352" class="stat">230</text><text x="24" y="378" class="stat-label">ACTIVE DAYS</text>
+<text x="246" y="352" class="stat">53 days</text><text x="246" y="378" class="stat-label">LONGEST STREAK</text>
 <text x="468" y="352" class="stat">488</text><text x="468" y="378" class="stat-label">PEAK CONTRIBUTIONS · Sep 6</text>
 <text x="690" y="352" class="stat">20.5</text><text x="690" y="378" class="stat-label">CONTRIB. / ACTIVE DAY</text>
 </svg>
