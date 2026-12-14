@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="915" height="420" viewBox="0 0 915 420" role="img" aria-labelledby="title desc">
 <title id="title">Recent commits and contribution statistics</title>
-<desc id="desc">The five latest commits by CYoJkoY in pinned public repositories, followed by 5,102 contributions from 2025-12-14 to 2026-12-13, across 238 active days.</desc>
+<desc id="desc">The five latest commits by CYoJkoY in pinned public repositories, followed by 5,162 contributions from 2025-12-14 to 2026-12-14, across 239 active days.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}.frame{fill:#1B1C20;stroke:#3B3935}.eyebrow{fill:#A39F95;font-size:10px;letter-spacing:2px}.row-date{fill:#A39F95;font-size:11px}.row-repo{fill:#EDEAE2;font-size:12.5px;font-weight:600}a{text-decoration:none}.row-message{fill:#A39F95;font-size:11px}.stat{fill:#EDEAE2;font-family:Georgia,'Times New Roman',serif;font-size:26px}.stat-label{fill:#A39F95;font-size:9.5px;letter-spacing:1.2px}</style>
 <rect class="frame" x=".5" y=".5" width="914" height="247" rx="2"/>
 <path d="M24 12H88" stroke="#C84A3B" stroke-width="2"/>
 <text class="eyebrow" x="24" y="30">LATEST WORK</text>
 <path d="M32 54V208" stroke="#3B3935"/>
-<circle cx="32" cy="60" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="64" class="row-date">2026-12-13</text><a href="https://github.com/CYoJkoY/Neo-Godot-Tools/commit/eac882e"><text x="146" y="64" class="row-repo">Neo-Godot-Tools</text></a><text x="380" y="64" class="row-message">feat(zig): decode string escapes when folding node paths (#344)</text>
-<circle cx="32" cy="96" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="100" class="row-date">2026-12-13</text><a href="https://github.com/syy674998887/Untargetable-MoreGhostExpansionPack/commit/2140b25"><text x="146" y="100" class="row-repo">Untargetable-MoreGhostExpa…</text></a><text x="380" y="100" class="row-message">chore(manifest): Bump version to 1.5.0.</text>
-<circle cx="32" cy="132" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="136" class="row-date">2026-12-13</text><a href="https://github.com/CYoJkoY/Neo-Godot-Tools/commit/3134d92"><text x="146" y="136" class="row-repo">Neo-Godot-Tools</text></a><text x="380" y="136" class="row-message">feat(zig): accept Godot 4 StringName literals when naming dynamic nod…</text>
-<circle cx="32" cy="168" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="172" class="row-date">2026-12-13</text><a href="https://github.com/CYoJkoY/Neo-Godot-Tools/commit/b160b02"><text x="146" y="172" class="row-repo">Neo-Godot-Tools</text></a><text x="380" y="172" class="row-message">feat(zig): fold inferred, typed and suite-scoped constants into stati…</text>
-<circle cx="32" cy="204" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="208" class="row-date">2026-12-13</text><a href="https://github.com/CYoJkoY/Neo-Godot-Tools/commit/8701680"><text x="146" y="208" class="row-repo">Neo-Godot-Tools</text></a><text x="380" y="208" class="row-message">feat(zig): model Node.reparent in the dynamic scene graph (#341)</text>
+<circle cx="32" cy="60" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="64" class="row-date">2026-12-14</text><a href="https://github.com/CYoJkoY/Neo-Godot-Tools/commit/251dcee"><text x="146" y="64" class="row-repo">Neo-Godot-Tools</text></a><text x="380" y="64" class="row-message">fix(zig): parse float literals of any length (#365)</text>
+<circle cx="32" cy="96" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="100" class="row-date">2026-12-14</text><a href="https://github.com/CYoJkoY/CapsLock-/commit/4a8f8d6"><text x="146" y="100" class="row-repo">CapsLock-</text></a><text x="380" y="100" class="row-message">chore(release): v1.17.5 (#238)</text>
+<circle cx="32" cy="132" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="136" class="row-date">2026-12-14</text><a href="https://github.com/syy674998887/Untargetable-MoreGhostExpansionPack/commit/ce62025"><text x="146" y="136" class="row-repo">Untargetable-MoreGhostExpa…</text></a><text x="380" y="136" class="row-message">fix(ghost): Fine-tune the projectile of the ghost&apos;s ranged weapon.</text>
+<circle cx="32" cy="168" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="172" class="row-date">2026-12-14</text><a href="https://github.com/CYoJkoY/CapsLock-/commit/a3c1419"><text x="146" y="172" class="row-repo">CapsLock-</text></a><text x="380" y="172" class="row-message">perf(spotlight): cut CapsLock+G latency by prebuilding the feather bi…</text>
+<circle cx="32" cy="204" r="2.5" fill="#C84A3B" fill-opacity=".85"/><text x="48" y="208" class="row-date">2026-12-14</text><a href="https://github.com/CYoJkoY/Neo-Godot-Tools/commit/3bc9a3f"><text x="146" y="208" class="row-repo">Neo-Godot-Tools</text></a><text x="380" y="208" class="row-message">feat(zig): fold NodePath constructor paths (#364)</text>
 <rect class="frame" x=".5" y="264.5" width="914" height="155" rx="2"/>
 <path d="M24 276H88" stroke="#C84A3B" stroke-width="2"/>
 <text class="eyebrow" x="24" y="296">THIS YEAR IN NUMBERS</text>
-<text x="24" y="352" class="stat">238</text><text x="24" y="378" class="stat-label">ACTIVE DAYS</text>
-<text x="246" y="352" class="stat">62 days</text><text x="246" y="378" class="stat-label">LONGEST STREAK</text>
+<text x="24" y="352" class="stat">239</text><text x="24" y="378" class="stat-label">ACTIVE DAYS</text>
+<text x="246" y="352" class="stat">63 days</text><text x="246" y="378" class="stat-label">LONGEST STREAK</text>
 <text x="468" y="352" class="stat">488</text><text x="468" y="378" class="stat-label">PEAK CONTRIBUTIONS · Sep 6</text>
-<text x="690" y="352" class="stat">21.4</text><text x="690" y="378" class="stat-label">CONTRIB. / ACTIVE DAY</text>
+<text x="690" y="352" class="stat">21.6</text><text x="690" y="378" class="stat-label">CONTRIB. / ACTIVE DAY</text>
 </svg>
