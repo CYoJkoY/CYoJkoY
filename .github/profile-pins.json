@@ -8,6 +8,10 @@
           "desc": "Lightweight AutoHotkey v2 navigation shortcuts and window manager."
         },
         {
+          "name": "paint-z",
+          "desc": "A layered raster editor written from scratch in Zig 0.17.1, aiming at the feature range of a desktop paint program"
+        },
+        {
           "name": "extras-",
           "desc": "Curated Scoop bucket providing niche, portable, and custom manifests."
         },
