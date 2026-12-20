@@ -18,10 +18,6 @@
         {
           "name": "Yoko-Windhawk-Mods",
           "desc": "Collection of native Windhawk modules for Windows shell customization."
-        },
-        {
-          "name": "PokeBonk-Desktop",
-          "desc": "Descargas oficiales de la app de escritorio de PokéBonk"
         }
       ]
     },
@@ -31,10 +27,6 @@
         {
           "name": "ChromiumCloudSync",
           "desc": "Lightweight Chromium sync for tabs, bookmarks, and extensions via Gist."
-        },
-        {
-          "name": "Neo-Godot-Tools",
-          "desc": "VS Code enhancement suite for Godot 3 and 4 development."
         },
         {
           "name": "Yoko-ScriptCat-Scripts",
