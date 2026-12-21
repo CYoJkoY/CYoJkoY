@@ -22,13 +22,14 @@ I make Windows utilities, browser extensions, and game mods. This is a selection
   <a href="https://github.com/CYoJkoY/ChromiumCloudSync"><img src="./pins/ChromiumCloudSync.svg?v=49dd54bb" alt="ChromiumCloudSync" width="390" /></a>
   <a href="https://github.com/CYoJkoY/Yoko-ScriptCat-Scripts"><img src="./pins/Yoko-ScriptCat-Scripts.svg?v=e21f6ab8" alt="Yoko-ScriptCat-Scripts" width="390" /></a>
   <a href="https://github.com/CYoJkoY/psd-preview"><img src="./pins/psd-preview.svg?v=d4ce30b0" alt="psd-preview" width="390" /></a>
+  <a href="https://github.com/CYoJkoY/Yoko-Winc-Plugins"><img src="./pins/Yoko-Winc-Plugins.svg?v=c5f2e61b" alt="Yoko-Winc-Plugins" width="390" /></a>
 </p>
 
 #### Mods & games
 
 <p align="left">
   <a href="https://github.com/CYoJkoY/Yoko-YzTato"><img src="./pins/Yoko-YzTato.svg?v=08b746bb" alt="Yoko-YzTato" width="390" /></a>
-  <a href="https://github.com/CYoJkoY/Yoko-NewContentLoader"><img src="./pins/Yoko-NewContentLoader.svg?v=1e11a234" alt="Yoko-NewContentLoader" width="390" /></a>
+  <a href="https://github.com/CYoJkoY/Yoko-NewContentLoader"><img src="./pins/Yoko-NewContentLoader.svg?v=e0630993" alt="Yoko-NewContentLoader" width="390" /></a>
   <a href="https://github.com/CYoJkoY/Yoko-MoreStatsContainer"><img src="./pins/Yoko-MoreStatsContainer.svg?v=f0f948fa" alt="Yoko-MoreStatsContainer" width="390" /></a>
   <a href="https://github.com/CYoJkoY/YokoAndCave-Fantasy"><img src="./pins/YokoAndCave-Fantasy.svg?v=383d64f5" alt="YokoAndCave-Fantasy" width="390" /></a>
   <a href="https://github.com/CYoJkoY/Yoko-DebugMenu"><img src="./pins/Yoko-DebugMenu.svg?v=a32cbee5" alt="Yoko-DebugMenu" width="390" /></a>
