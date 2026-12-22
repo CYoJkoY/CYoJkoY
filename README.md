@@ -19,7 +19,7 @@ I make Windows utilities, browser extensions, and game mods. This is a selection
 #### Extensions & developer tools
 
 <p align="left">
-  <a href="https://github.com/CYoJkoY/ChromiumCloudSync"><img src="./pins/ChromiumCloudSync.svg?v=49dd54bb" alt="ChromiumCloudSync" width="390" /></a>
+  <a href="https://github.com/CYoJkoY/ChromiumCloudSync"><img src="./pins/ChromiumCloudSync.svg?v=4f8dfec3" alt="ChromiumCloudSync" width="390" /></a>
   <a href="https://github.com/CYoJkoY/Yoko-ScriptCat-Scripts"><img src="./pins/Yoko-ScriptCat-Scripts.svg?v=e21f6ab8" alt="Yoko-ScriptCat-Scripts" width="390" /></a>
   <a href="https://github.com/CYoJkoY/psd-preview"><img src="./pins/psd-preview.svg?v=d4ce30b0" alt="psd-preview" width="390" /></a>
   <a href="https://github.com/CYoJkoY/Yoko-Winc-Plugins"><img src="./pins/Yoko-Winc-Plugins.svg?v=c5f2e61b" alt="Yoko-Winc-Plugins" width="390" /></a>
